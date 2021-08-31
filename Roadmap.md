@@ -13,6 +13,4 @@
 11. Create another car
 12. Make a bluetooth tracking system with three bluetooth beacon readers to triangulate cars over a track (create zones for checkpoints and set up the cars as beacons) How can a car drive the track to draw the track into the system so zones aren't manually placed?
 13. Celebrate
-14. Strap on a camera and use OPEN CV to follow a line around a room.
-15. Celebrate
-16. Start doing AWS Deep Racer.
+14. Build a donkey car https://docs.donkeycar.com/roll_your_own/ and retire the lego one
