@@ -3,7 +3,7 @@
 3. Use LEDs to mock controller inputs for left and right
 4. Hook up two motors to get drive chain
 5. Hook up a motor to a lego steering rack
-6. Make bodged car assembly and get it working off batteries
+6. Make bodged car assembly and get it working off batteries (5v/6v step up transformers or AA in serial)
 7. Celebrate
 8. Create an algorithm so that when going around a corner the outside wheel goes faster, or the inside wheel goes slower (a digital differential) (Check for existing turning circle algorithms)
 9. Celebrate
